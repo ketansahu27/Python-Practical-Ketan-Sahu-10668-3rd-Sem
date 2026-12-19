@@ -27,5 +27,3 @@
 4. Run any program with `python path/to/file.py`.
 
 All programs include sample data or create the required supporting files when executed.
-
-> **Before submission:** Replace `10668-3rd-Sem` in this README and the header of each Python file with your actual university roll number. Review the programs and practise explaining their logic.
